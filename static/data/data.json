@@ -11,43 +11,43 @@
         "id": "fe02",
         "name": "Svelte", 
         "icon": "https://cdn.simpleicons.org/svelte/ffffff", 
-        "color": "#ff3e00" 
+        "color": "#ffffff" 
       },
       { 
         "id": "fe03",
         "name": "Html", 
         "icon": "https://cdn.simpleicons.org/html5/ffffff", 
-        "color": "#e34c26" 
+        "color": "#ffffff" 
       },
       { 
         "id": "fe04",
         "name": "Css", 
         "icon": "https://cdn.simpleicons.org/css/ffffff", 
-        "color": "#264de4" 
+        "color": "#ffffff" 
       },
       { 
         "id": "fe05",
         "name": "JavaScript", 
         "icon": "https://cdn.simpleicons.org/javascript/ffffff", 
-        "color": "#f7df1e" 
+        "color": "#ffffff" 
       },
       { 
         "id": "fe06",
         "name": "TailwindCSS", 
         "icon": "https://cdn.simpleicons.org/tailwindcss/ffffff", 
-        "color": "#38bdf8" 
+        "color": "#ffffff" 
       },
       { 
         "id": "fe07",
         "name": "Bootstrap", 
         "icon": "https://cdn.simpleicons.org/bootstrap/ffffff", 
-        "color": "#7952b3" 
+        "color": "#ffffff" 
       },
       { 
         "id": "fe08",
         "name": "TypeScript", 
         "icon": "https://cdn.simpleicons.org/typescript/ffffff", 
-        "color": "#3178c6" 
+        "color": "#ffffff" 
       }
     ],
     "backend": [
@@ -55,31 +55,37 @@
         "id": "be01",
         "name": "Laravel", 
         "icon": "https://cdn.simpleicons.org/laravel/ffffff", 
-        "color": "#ff2d20" 
+        "color": "#ffffff" 
       },
       { 
         "id": "be02",
-        "name": "PHP", 
-        "icon": "https://cdn.simpleicons.org/php/ffffff", 
-        "color": "#777bb4" 
+        "name": "Express js", 
+        "icon": "https://cdn.simpleicons.org/express/fffff", 
+        "color": "#ffffff" 
       },
       { 
         "id": "be03",
-        "name": "MongoDB", 
-        "icon": "https://cdn.simpleicons.org/mongodb/ffffff", 
-        "color": "#777bb4" 
+        "name": "PHP", 
+        "icon": "https://cdn.simpleicons.org/php/ffffff", 
+        "color": "#ffffff" 
       },
       { 
         "id": "be04",
-        "name": "PostgreSQL", 
-        "icon": "https://cdn.simpleicons.org/postgresql/ffffff", 
-        "color": "#777bb4" 
+        "name": "MongoDB", 
+        "icon": "https://cdn.simpleicons.org/mongodb/ffffff", 
+        "color": "#ffffff" 
       },
       { 
         "id": "be05",
+        "name": "PostgreSQL", 
+        "icon": "https://cdn.simpleicons.org/postgresql/ffffff", 
+        "color": "#ffffff" 
+      },
+      { 
+        "id": "be06",
         "name": "MySQL", 
         "icon": "https://cdn.simpleicons.org/mysql/ffffff", 
-        "color": "#007396" 
+        "color": "#ffffff" 
       }
     ],
     "uidesign": [
@@ -87,7 +93,7 @@
         "id": "ui01",
         "name": "Figma", 
         "icon": "https://cdn.simpleicons.org/figma/ffffff", 
-        "color": "#f24e1e" 
+        "color": "#ffffff" 
       }
     ],
     "tools": [
@@ -102,91 +108,81 @@
         "name": "Github", 
         "icon": "https://cdn.simpleicons.org/github/ffffff", 
         "color": "#ffffff" 
+      },
+      {
+        "id": "tl03",
+        "name": "Postman",
+        "icon": "https://cdn.simpleicons.org/postman/ffffff",
+        "color": "#ffffff"
+      },
+      {
+        "id": "tl04",
+        "name": "Vite",
+        "icon": "https://cdn.simpleicons.org/vite/ffffff",
+        "color": "#ffffff"
       }
     ]
   },
   "projects": [
     {
       "id": "prjct01",
-      "title": "Personal Portfolio using Sveltekit",
-      "description": "Personal portfolio website built with Svelte and TailwindCSS.",
-      "link": "https://portodeva.vercel.app/",
-      "image": "../assets/img/projects/portosv.webp",
-      "tags": ["Vite", "Sveltekit", "Typescript", "TailwindCSS"],
+      "title": "Deva Voyages Tours & Travel",
+      "description": "A responsive travel company website designed to showcase tour packages, travel experiences, and destinations while simplifying customer inquiries.",
+      "link": "https://www.devavoyages.com/",
+      "image": "../assets/img/projects/devavoyages.png",
+      "tags": ["HTML5", "CSS", "JavaScript", "Bootstrap", "PHP", "AOS", "SwiperJS"],
       "featured": true
     },
     {
       "id": "prjct02",
-      "title": "Personal Portfolio using React JS",
-      "description": "Personal portfolio website built with React and TailwindCSS.",
-      "link": "https://devadattaporto.vercel.app/",
-      "image": "../assets/img/projects/portoreact.webp",
-      "tags": ["Vite", "React JS", "Javascript", "TailwindCSS", "AOS"]
+      "title": "Laporin – Digital Public Complaint Management System",
+      "description": "A digital public complaint management platform developed for Dauh Puri Kangin, enabling residents to submit complaints, track report progress, and communicate issues to local authorities.",
+      "link": "https://laporin-dauh-puri-kangin.vercel.app/",
+      "image": "../assets/img/projects/laporin.png",
+      "tags": ["React", "Vite", "Tailwind CSS", "React Router", "Supabase", "PostgreSQL"],
+      "featured": true
     },
     {
       "id": "prjct03",
-      "title": "Deva Voyages Tours & Travel Landing Page",
-      "description": "Landing page for Deva Voyages Tours & Travel",
-      "link": "https://www.devavoyages.com/",
-      "image": "../assets/img/projects/devavoyagestt.webp",
-      "tags": ["HTML5", "CSS", "Javascript", "Bootstrap", "PHP", "AOS", "SwiperJS"],
+      "title": "BUMI – Sustainable E-Commerce Platform",
+      "description": "A full-stack e-commerce platform promoting sustainable consumption through eco-friendly products, featuring product catalogs, shopping carts, order management, and integrated digital payments.",
+      "link": "https://bumi-ecommerce.vercel.app/",
+      "image": "../assets/img/projects/bumi-ecommerce.png",
+      "tags": ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "Prisma", "Neon", "Midtrans"],
       "featured": true
     },
     {
       "id": "prjct04",
-      "title": "Deva Voyages Event Organizer Landing Page",
-      "description": "Landing page for Deva Voyages Event Organizer",
-      "link": "https://www.devavoyagesevents.com/",
-      "image": "../assets/img/projects/devavoyageseo.webp",
-      "tags": ["HTML5", "CSS", "Javascript", "Bootstrap", "PHP"]
+      "title": "Flora & Co. Landing Page",
+      "description": "A responsive landing page for a floral business, designed to showcase products and establish a visually appealing digital brand presence.",
+      "link": "https://1610deva.github.io/flora-co/",
+      "image": "../assets/img/projects/floraco.webp",
+      "tags": ["HTML5", "CSS", "JavaScript", "Bootstrap"],
+      "featured": false
     },
     {
       "id": "prjct05",
-      "title": "Flora & Co. Landing Page",
-      "description": "Landing page for Flora & Co. built with HTML, CSS, Javascript and Bootstrap.",
-      "link": "https://1610deva.github.io/flora-co/",
-      "image": "../assets/img/projects/floraco.webp",
-      "tags": ["HTML5", "CSS", "Javascript", "Bootstrap"],
+      "title": "Maheswari Makeup Artist",
+      "description": "A responsive business landing page designed to showcase makeup artistry, beauty services, and professional portfolios while facilitating customer inquiries.",
+      "link": "https://maheswari-mua.vercel.app/",
+      "image": "../assets/img/projects/maheswari.png",
+      "tags": ["HTML5", "CSS", "JavaScript"],
       "featured": false
     },
     {
       "id": "prjct06",
-      "title": "MySneakers Shoes Store Website",
-      "description": "Modern landing page for UI Kit built with Laravel and Midtrans as a payment gateway.",
-      "link": "https://github.com/1610Deva/MySneakers",
-      "image": "../assets/img/projects/mysneakers.webp",
-      "tags": ["Laravel", "PHP", "Alpine JS", "MySQL", "Midtrans", "TailwindCSS"],
-      "featured": true
-    },
-    {
-      "id": "prjct07",
-      "title": "YourFit Application Design",
-      "description": "Modern landing page for YourFit application design.",
-      "link": "#",
-      "image": "../assets/img/projects/yourfit.webp",
-      "tags": ["Figma", "Canva"]
-    },
-    {
-      "id": "prjct08",
-      "title": "iFLearning Application Design",
-      "description": "Modern landing page for iFLearning application design.",
+      "title": "iFLearning – Mobile Application Design",
+      "description": "A UI/UX design concept for a digital learning application focused on intuitive navigation, visual consistency, and a user-friendly learning experience.",
       "link": "#",
       "image": "../assets/img/projects/iflearning.webp",
-      "tags": ["Figma", "Canva"]
-    },
-    {
-      "id": "prjct09",
-      "title": "Vigenere Encryption & Decryption",
-      "description": "This web application can encrypt and decrypt messages using Vigenere encryption algorithm.",
-      "link": "https://1610deva.github.io/vigeneree-encryption/",
-      "image": "../assets/img/projects/vigenere-porto.webp",
-      "tags": ["HTML", "CSS", "Javascript"]
+      "tags": ["Figma", "Canva"],
+      "featured": false
     }
   ],
   "experiences": [
     {
       "id": 1,
-      "company": "Software Development Laboratory - State University of Surabaya",
+      "company": "Software Development Laboratory - Surabaya State University",
       "position": "Laboratory Assistant",
       "period": "Apr, 2025 — Present",
       "description": "Assisted in the Software Development Laboratories. Responsible for managing modules that will published into the lab website.",
@@ -196,43 +192,23 @@
     },
     {
       "id": 2,
-      "company": "Artificial Intelligence Study Program - State University of Surabaya",
+      "company": "Artificial Intelligence Study Program - Surabaya State University",
       "position": "Teaching Assistant for Computer Architecture Lecture",
-      "period": "Feb, 2026 — Present",
+      "period": "Feb, 2026 — Aug, 2026",
       "description": "Supported the delivery of Computer Architecture lectures and practical workshops. Guided students through fundamental system concepts, provided mentorship on assignments, and ensured the smooth execution of laboratory activities and course assessments.",
       "type": "work",
       "workingtype": "On Site",
       "color": "red"
     },
     {
-      "id": 3,
-      "company": "Mbak Mas Fakultas Teknik Universitas Negeri Surabaya",
-      "position": "Event Committee",
-      "period": "Nov, 2025 ",
-      "description": "Participated as a event committee member for 'Mbak Mas Fakultas Teknik (Faculty Ambassador)' event at Universitas Negeri Surabaya. Responsible for organizing the event according to the rundown that has been designed with other committee members.",
-      "type": "work",
-      "workingtype": "Volunteer",
-      "color": "green"
-    },
-    {
       "id": 4,
       "company": "Deva Voyages Bali",
-      "position": "IT Support & Web Developer",
+      "position": "Web Developer & Digital Content Manager",
       "period": "2021 — Present",
       "description": "Developed a landing page for Deva Voyages Bali. Responsible for managing website content, creating promotional materials for social media, and providing IT support for the company's needs.",
       "type": "work",
       "workingtype": "Freelance",
       "color": "yellow"
-    },
-    {
-      "id": 5,
-      "company": "Ag Pratama Bali",
-      "position": "Liaison Officer & IT Support",
-      "period": "2021 — 2022",
-      "description": "Acted as a strategic liaison between clients and the internal team to design and customize bespoke event and tour programs. Managed the company’s digital presence by overseeing social media platforms and producing comprehensive post-event recaps and documentation to ensure high-quality brand storytelling.",
-      "type": "work",
-      "workingtype": "Freelance",
-      "color": "purple"
     }
   ],
   "education": [
@@ -263,38 +239,6 @@
       "period": "2024 — Present",
       "description": "Affiliated with a global movement in higher education, GDG On Campus Universitas Negeri Surabaya serves as a platform for students to acquire and exchange technical skills. The organization emphasizes the development of proficiency in Google-centric technologies and collaborative learning.",
       "color": "red"
-    },
-    {
-      "id": 2,
-      "position": "Member of Group",
-      "organization-name": "Novo Club by Paragon",
-      "period": "2026 — Present",
-      "description": "A community for young Indonesians who love to learn, create, and explore. Joining Novo Club opens the door to a world of exclusive content, workshops, competitions, and connections that help me grow in passions and achieve my goals.",
-      "color": "blue"
-    },
-    {
-      "id": 3,
-      "position": "School Journalist - Vice President",
-      "organization-name": "PERS KRIAS School Journalist - SMA NEGERI 5 DENPASAR",
-      "period": "2023 — 2024",
-      "description": "Led a team of student journalists as Vice President, coordinating editorial and event documentation for school-wide projects. Documented 10+ school events through photography and written coverage, producing content distributed across school platforms.",
-      "color": "yellow"
-    },
-    {
-      "id": 4,
-      "position": "Head of Public Relations",
-      "organization-name": "SMANELA English Club - SMA NEGERI 5 DENPASAR",
-      "period": "2023 — 2024",
-      "description": "Responsible for maintaining relationships with other organizations, distributing information, and promoting the organization to the public. Also, managing the organization's social media.",
-      "color": "green"
-    },
-    {
-      "id": 5,
-      "position": "Head of Videography Division",
-      "organization-name": "SPENSIX Multimedia - SMP NEGERI 6 DENPASAR",
-      "period": "2022 — 2023",
-      "description": "Responsible for planning, organizing, and executing videography projects for the organization. This includes creating event videos, promotional content, and other multimedia materials. Winning 2nd Place Video blog competition and Most Favorite Short Movie",
-      "color": "purple"
     }
   ],
   "achievements": [

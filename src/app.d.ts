@@ -4,7 +4,9 @@ declare global {
 	namespace App {
 		// interface Error {}
 		// interface Locals {}
-		// interface PageData {}
+		interface PageData {
+			portfolio: typeof import('../static/data/data.json');
+		}
 		// interface PageState {}
 		// interface Platform {}
 	}
