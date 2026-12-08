@@ -47,7 +47,7 @@
 		</p>
 		<p>
 			I’m pursuing a Bachelor’s degree in Informatics Engineering at State University of Surabaya,
-			with a GPA of 3.89/4.00, while serving as a Software Development Laboratory Assistant.
+			with a GPA of 3.92/4.00, while serving as a Software Development Laboratory Assistant.
 		</p>
 		<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
 		<a href={cv} class="button secondary" download>Download CV <span>↓</span></a>
