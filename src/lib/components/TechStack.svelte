@@ -11,7 +11,8 @@
 		Html: 'html5',
 		Css: 'css',
 		TailwindCSS: 'tailwindcss',
-		'Express js': 'express'
+		'Express js': 'express',
+		'Node Js': 'nodejs'
 	};
 </script>
 

@@ -86,6 +86,12 @@
         "name": "MySQL", 
         "icon": "https://cdn.simpleicons.org/mysql/ffffff", 
         "color": "#ffffff" 
+      },
+      { 
+        "id": "be07",
+        "name": "Node Js", 
+        "icon": "https://cdn.simpleicons.org/nodedotjs/ffffff", 
+        "color": "#ffffff" 
       }
     ],
     "uidesign": [
